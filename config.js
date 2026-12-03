@@ -2,9 +2,9 @@
 window.KPI_CONFIG = {
   // ใส่ URL ของ Google Apps Script Web App (ดูขั้นตอนใน README.md)
   // เว้นว่าง = โหมดทดลอง: เก็บข้อมูลในเครื่องของผู้ใช้เท่านั้น (ยังส่งออก Excel ได้)
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbztzjGLFDKF5JBJb8pGcOEdWRAvLI6HfAP1WaC-RZ0dImOID9OI9TAeLdAeVYMQjGXB/exec",
   // รหัสผ่านร่วมแบบง่าย (ต้องตรงกับ KEY ใน Code.gs) กันคนนอกเข้ามาแก้ข้อมูลโดยไม่ตั้งใจ
-  API_KEY: "",
-  HOSPITAL_NAME: "โรงพยาบาลของเรา",
+  API_KEY: "bpi10772",
+  HOSPITAL_NAME: "โรงพยาบาลบางปะอิน",
   FISCAL_YEAR: "2570"
 };
