@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THIP KPI Planner – เลือกและมอบหมายตัวชี้วัดโรงพยาบาล</title>
+<meta name="description" content="คลังตัวชี้วัด THIP 2570 อ่านความหมาย ข้อมูลที่ต้องเก็บ และมอบหมายผู้รับผิดชอบ ส่งออก Excel / Google Sheets">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/">
+      <span class="logo">KPI</span>
+      <span class="brand-t"><b>THIP KPI Planner</b><small id="hospName">โรงพยาบาลของเรา</small></span>
+    </a>
+    <nav class="tabs" id="tabs">
+      <a href="#/" data-tab="browse">คลังตัวชี้วัด</a>
+      <a href="#/mine" data-tab="mine">ตัวชี้วัดที่เลือก <span class="pill" id="cntSel">0</span></a>
+      <a href="#/summary" data-tab="summary">สรุปติดตาม</a>
+      <a href="#/settings" data-tab="settings">ตั้งค่า</a>
+    </nav>
+    <div class="sync" id="sync" title="สถานะการบันทึก"><i></i><span>กำลังโหลด…</span></div>
+  </div>
+</header>
+
+<main id="app" class="wrap"><p class="muted" style="padding:40px 0;text-align:center">กำลังโหลดข้อมูลตัวชี้วัด…</p></main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-back" data-close></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" id="drawerPanel"></div>
+</aside>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
